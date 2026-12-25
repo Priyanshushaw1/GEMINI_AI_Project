@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Downbot
 
 A calm, authentication-only starting point for a future multi-model AI chat app.
@@ -134,3 +135,6 @@ setting automatically. All colors are semantic tokens in
 query, so components never hard-code colors.
 
 See [backend API documentation](./backend/README.md) for all request/response examples.
+=======
+# GEMINI_AI_Project
+>>>>>>> e6be506fee3387d8d2f3cd73a4a7a8e59383395d
